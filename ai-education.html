@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI in Software Engineering Education — Junaid Shuja</title>
+  <meta name="description" content="How Junaid Shuja integrates generative AI into CS445 Software Engineering: the Human-Grounded AI-Assisted framework, the AI Assessment Scale, and classroom evidence.">
+  <meta property="og:title" content="AI in Software Engineering Education — Junaid Shuja">
+  <meta property="og:description" content="How Junaid Shuja integrates generative AI into CS445 Software Engineering: the Human-Grounded AI-Assisted framework, the AI Assessment Scale, and classroom evidence.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239E1B32'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' text-anchor='middle' fill='%23fff'%3EJ%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="index.html">Junaid Shuja</a>
+      <nav class="nav" aria-label="Site">
+        <a href="research.html">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="ai-education.html" aria-current="page">AI in SE Education</a>
+        <a href="talks.html">Talks</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="wrap">
+        <p class="eyebrow">Teaching and research</p>
+        <h1>AI in Software Engineering Education</h1>
+        <p class="lede">Generative AI can write code, draft requirements, and sketch UML in seconds. The question for educators is not whether students will use it, but whether they will still learn to think like engineers. This page explains how I approach that question in CS445 Software Engineering, and what the evidence so far shows.</p>
+      </div>
+    </div>
+
+    <!-- ================= WHY ================= -->
+    <section class="block" id="why" aria-labelledby="h-why">
+      <div class="wrap">
+        <h2 id="h-why">Why it matters</h2>
+        <div class="content">
+          <!-- Your voice: expand this section with your own argument. -->
+          <p>When students reach for AI before they understand the problem, they produce work that looks finished but that they cannot explain, debug, or defend. When they never use AI, they graduate unprepared for the way software is now built. My goal is the middle path: graduates who can do the work themselves and who can direct, check, and improve what an AI tool produces.</p>
+          <p>Two ideas guide everything below. Human understanding comes first, and AI use should be explicit, so students never have to guess what is allowed.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FRAMEWORK ================= -->
+    <section class="block" id="framework" aria-labelledby="h-framework">
+      <div class="wrap">
+        <h2 id="h-framework">The Human-Grounded AI-Assisted framework</h2>
+        <div class="content">
+          <p>The framework sequences manual and AI-assisted learning across the course. Students build a skill by hand before they are allowed to accelerate it with AI, and they are assessed on their judgment as well as on the final artifact.</p>
+          <!-- Edit these steps to match the framework's exact phases and terminology. -->
+          <ol class="steps">
+            <li><div><b>Ground it by hand</b><span>Students first practice each core skill (eliciting requirements, modeling in UML, designing tests) without AI, so they know what good work looks like.</span></div></li>
+            <li><div><b>Assist with AI</b><span>They then repeat or extend the task with AI tools, using structured prompting strategies such as zero-shot, few-shot, and chain-of-thought.</span></div></li>
+            <li><div><b>Judge and justify</b><span>They compare AI output against their own understanding, correct it, and explain their choices. That critique is graded alongside the deliverable.</span></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EVIDENCE ================= -->
+    <section class="block" id="evidence" aria-labelledby="h-evidence">
+      <div class="wrap">
+        <h2 id="h-evidence">Evidence from CS445</h2>
+        <div class="content">
+          <p class="stat" style="margin-bottom:1.25rem">
+            <span class="num">54% → 78%</span>
+            <span class="cap">Mean assignment scores before and after structured, human-first AI integration.</span>
+          </p>
+          <p>In a two-semester classroom study (Fall 2025 and Spring 2026), mean assignment scores rose from roughly 54% to 78% after the framework was introduced. The study is reported in <em>Human-Grounded AI-Assisted Software Engineering Education: An Empirical Study of Learning Outcomes</em> (J. Shuja and A. Saha, SEET 2026).</p>
+          <p>Next, I am extending this work into a multi-cohort study that tests when, and in what order, AI assistance helps students learn most.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= AIAS ================= -->
+    <section class="block" id="aias" aria-labelledby="h-aias">
+      <div class="wrap">
+        <h2 id="h-aias">The AI Assessment Scale in my courses</h2>
+        <div class="content">
+          <p>To make expectations explicit, I use the <a href="https://arxiv.org/abs/2412.09029">AI Assessment Scale (AIAS)</a> developed by Mike Perkins, Leon Furze, Jasper Roe, and Jason MacVaugh. The scale gives each assessment one of five levels of permitted AI use. No level is “best”; the right level depends on what the assessment is meant to show.</p>
+          <p>Below, each level is summarized in my own words, alongside where it fits in CS445.</p>
+          <!-- Draft mapping: adjust the "In CS445" column to your actual assignments. -->
+          <ol class="scale">
+            <li>
+              <span class="lvl">1</span>
+              <div><span class="name">No AI</span><span class="what">The work is done entirely without AI, so it shows what the student knows and can do unaided.</span></div>
+              <div class="use">In-class quizzes and first-attempt exercises, such as writing requirements and hand-drawing UML diagrams before any tool is introduced.</div>
+            </li>
+            <li>
+              <span class="lvl">2</span>
+              <div><span class="name">AI Planning</span><span class="what">AI may help with brainstorming, research, and planning, but the submitted work is the student’s own.</span></div>
+              <div class="use">Project proposals and early requirements discovery: exploring stakeholder questions and scoping ideas before teams commit to a design.</div>
+            </li>
+            <li>
+              <span class="lvl">3</span>
+              <div><span class="name">AI Collaboration</span><span class="what">AI may help draft and refine the work, and the student critically evaluates and modifies what it produces.</span></div>
+              <div class="use">Generating user stories or UML from requirements with structured prompts, then correcting the output and submitting a short critique and prompt log.</div>
+            </li>
+            <li>
+              <span class="lvl">4</span>
+              <div><span class="name">Full AI</span><span class="what">AI may be used throughout the task, with the student directing it toward the goal and remaining accountable for the result.</span></div>
+              <div class="use">Implementation and testing sprints in the team project, using AI coding assistants. Every team member must be able to explain and defend the code in review.</div>
+            </li>
+            <li>
+              <span class="lvl">5</span>
+              <div><span class="name">AI Exploration</span><span class="what">AI is used creatively to solve the problem or to investigate new ways of doing the task itself.</span></div>
+              <div class="use">Extension work: building AI features into the team product, or comparing prompting strategies and evaluating how well AI performs a software engineering task.</div>
+            </li>
+          </ol>
+          <p class="attrib">Level names from the AI Assessment Scale, adapted from Perkins, Furze, Roe, and MacVaugh (2024) and Perkins, Roe, and Furze (2024), licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. Level descriptions are paraphrased, and the CS445 column is my own. See the authors’ papers below and <a href="https://drmikeperkins.com/">drmikeperkins.com</a> for the official scale and visual guide.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TALKS ================= -->
+    <section class="block" id="talks" aria-labelledby="h-talks">
+      <div class="wrap">
+        <h2 id="h-talks">Talks on this topic</h2>
+        <div class="content">
+          <ul class="entries dated">
+            <li>
+              <div class="when">Fall 2026</div>
+              <div>
+                <span class="entry-title">Is AI Killing Learning Outcomes?</span>
+                <div class="meta">Speaker. Kent Library Speaker Forum, Southeast Missouri State University</div>
+              </div>
+            </li>
+            <li>
+              <div class="when">June 2026</div>
+              <div>
+                <span class="entry-title">AI Integration in Software Engineering Education: Impacts and Outcomes</span>
+                <div class="meta">Speaker. NAIRR Pilot Classroom Expansion Conference, Orlando</div>
+              </div>
+            </li>
+          </ul>
+          <p class="more"><a href="talks.html#invite">Invite me to speak or run a faculty workshop →</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= USE IT ================= -->
+    <section class="block" id="use" aria-labelledby="h-use">
+      <div class="wrap">
+        <h2 id="h-use">Use this in your course</h2>
+        <div class="content">
+          <p>If you teach software engineering or another project-based course and want to try this approach, I am happy to share assignment designs and syllabus language. Email me at <a href="mailto:jshuja@semo.edu">jshuja@semo.edu</a>.</p>
+          <!-- Add downloadable resources here later, e.g. a syllabus AI-use statement or an assignment template. -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REFERENCES ================= -->
+    <section class="block" id="references" aria-labelledby="h-refs">
+      <div class="wrap">
+        <h2 id="h-refs">References</h2>
+        <div class="content">
+          <ul class="refs">
+            <li>Perkins, M., Furze, L., Roe, J., &amp; MacVaugh, J. (2024). The Artificial Intelligence Assessment Scale (AIAS): A framework for ethical integration of generative AI in educational assessment. <em>Journal of University Teaching and Learning Practice, 21</em>(6). <a href="https://doi.org/10.53761/q3azde36">https://doi.org/10.53761/q3azde36</a></li>
+            <li>Perkins, M., Roe, J., &amp; Furze, L. (2024). The AI Assessment Scale revisited: A framework for educational assessment. arXiv:2412.09029. <a href="https://arxiv.org/abs/2412.09029">https://arxiv.org/abs/2412.09029</a></li>
+            <li>Shuja, J., &amp; Saha, A. (2026). Human-Grounded AI-Assisted software engineering education: An empirical study of learning outcomes. <em>International Conference on Software Engineering of Emerging Technologies (SEET)</em>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>© <span id="yr">2026</span> Junaid Shuja · Department of Computer Science, Southeast Missouri State University</div>
+      <ul>
+        <li><a href="mailto:jshuja@semo.edu">jshuja@semo.edu</a></li>
+        <li><a href="https://scholar.google.com/citations?user=tWRIBtoAAAAJ&amp;hl=en">Google Scholar</a></li>
+        <!-- Add when ready: LinkedIn, ORCID, GitHub, DBLP -->
+      </ul>
+    </div>
+  </footer>
+
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>

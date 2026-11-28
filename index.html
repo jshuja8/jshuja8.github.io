@@ -4,195 +4,30 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Junaid Shuja — Computer Science, SEMO</title>
-  <meta name="description" content="Junaid Shuja, Assistant Professor of Computer Science at Southeast Missouri State University. Research in machine learning for computer networks, cloud and edge computing, cybersecurity, and AI-assisted software engineering education.">
+  <meta name="description" content="Junaid Shuja, Assistant Professor of Computer Science at Southeast Missouri State University. Machine learning for computer networks, cloud and edge computing, cybersecurity, and AI in software engineering education.">
   <meta property="og:title" content="Junaid Shuja — Computer Science, SEMO">
-  <meta property="og:description" content="Machine learning for networks, cloud and edge computing, cybersecurity, and AI-assisted software engineering education.">
+  <meta property="og:description" content="Junaid Shuja, Assistant Professor of Computer Science at Southeast Missouri State University. Machine learning for computer networks, cloud and edge computing, cybersecurity, and AI in software engineering education.">
   <meta property="og:type" content="website">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239E1B32'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='20' text-anchor='middle' fill='%23fff'%3EJ%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <style>
-    /* ---------- Tokens ---------- */
-    :root {
-      --paper: #F5F6F3;
-      --ink: #1B2229;
-      --muted: #5A6570;
-      --rule: #D5DAD6;
-      --tint: #E8ECEA;
-      --accent: #9E1B32;      /* crimson, a nod to SEMO red */
-      --accent-soft: #F3E3E6;
-      --todo: #FFF3B0;
-
-      --serif: "Literata", Georgia, "Times New Roman", serif;
-      --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-
-      --measure: 40rem;
-      --rail: 11rem;
-      --gap: clamp(1.5rem, 4vw, 3.5rem);
-    }
-    @media (prefers-color-scheme: dark) {
-      :root:not([data-theme="light"]) {
-        --paper: #14181C;
-        --ink: #E7EAE8;
-        --muted: #9AA5AE;
-        --rule: #2C343B;
-        --tint: #1C2227;
-        --accent: #E0697E;
-        --accent-soft: #3A1F25;
-        --todo: #5A4E12;
-      }
-    }
-
-    /* ---------- Base ---------- */
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: var(--serif);
-      font-size: 1.0625rem;
-      line-height: 1.68;
-      font-optical-sizing: auto;
-    }
-    a { color: inherit; text-decoration-color: var(--accent); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
-    a:hover { color: var(--accent); }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
-    mark.todo { background: var(--todo); color: inherit; padding: 0 0.15em; border-radius: 2px; }
-    .skip { position: absolute; left: -999px; top: 0; background: var(--ink); color: var(--paper); padding: 0.5rem 1rem; z-index: 10; }
-    .skip:focus { left: 1rem; top: 1rem; }
-
-    .wrap { max-width: 68rem; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2.5rem); }
-
-    /* ---------- Header ---------- */
-    .site-head {
-      position: sticky; top: 0; z-index: 5;
-      background: color-mix(in srgb, var(--paper) 92%, transparent);
-      backdrop-filter: blur(6px);
-      border-bottom: 1px solid var(--rule);
-    }
-    .site-head .wrap { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding-top: 0.9rem; padding-bottom: 0.9rem; }
-    .brand { font-weight: 600; font-size: 1.05rem; text-decoration: none; white-space: nowrap; }
-    .nav { font-family: var(--sans); font-size: 0.9rem; display: flex; gap: 1.25rem; overflow-x: auto; scrollbar-width: none; }
-    .nav::-webkit-scrollbar { display: none; }
-    .nav a { text-decoration: none; color: var(--muted); white-space: nowrap; }
-    .nav a:hover { color: var(--ink); }
-
-    /* ---------- Hero ---------- */
-    .hero { padding: clamp(3rem, 9vw, 6.5rem) 0 clamp(2.5rem, 6vw, 4.5rem); border-bottom: 1px solid var(--rule); }
-    .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: var(--gap); align-items: center; }
-    .hero-who { font-family: var(--sans); font-size: 0.95rem; color: var(--muted); margin: 0 0 1.25rem; }
-    .hero-who strong { color: var(--ink); font-weight: 600; }
-    .hero h1 {
-      font-weight: 400;
-      font-size: clamp(1.9rem, 4.2vw, 3rem);
-      line-height: 1.18;
-      letter-spacing: -0.012em;
-      margin: 0 0 1.5rem;
-      max-width: 22ch;
-    }
-    .hero p.lede { margin: 0 0 1.75rem; max-width: 36rem; color: var(--muted); }
-    .hero-links { font-family: var(--sans); font-size: 0.92rem; display: flex; flex-wrap: wrap; gap: 0.6rem 1.4rem; margin: 0; padding: 0; list-style: none; }
-    .hero-links a { font-weight: 500; }
-
-    /* topology figure: the one memorable element */
-    .topo { width: 100%; max-width: 22rem; justify-self: end; }
-    .topo svg { width: 100%; height: auto; display: block; overflow: visible; }
-    .topo .link { stroke: var(--rule); stroke-width: 1.5; fill: none; }
-    .topo .path { stroke: var(--accent); stroke-width: 1.5; fill: none; stroke-dasharray: 4 5; opacity: 0.55; }
-    .topo .node { fill: var(--paper); stroke: var(--ink); stroke-width: 1.5; }
-    .topo .node.hot { fill: var(--accent); stroke: var(--accent); }
-    .topo text { font-family: var(--sans); font-size: 12px; fill: var(--muted); }
-    .topo .packet { fill: var(--accent); }
-    .topo figcaption { font-family: var(--sans); font-size: 0.8rem; color: var(--muted); margin-top: 0.75rem; line-height: 1.5; }
-    @media (prefers-reduced-motion: reduce) { .topo .packet { display: none; } }
-
-    /* ---------- Sections ---------- */
-    section.block { padding: clamp(2.5rem, 6vw, 4rem) 0; border-bottom: 1px solid var(--rule); scroll-margin-top: 4rem; }
-    section.block .wrap { display: grid; grid-template-columns: var(--rail) minmax(0, var(--measure)); gap: var(--gap); }
-    section.block h2 {
-      font-family: var(--sans); font-size: 0.95rem; font-weight: 600;
-      color: var(--ink); margin: 0.35rem 0 0;
-      position: sticky; top: 5rem; align-self: start;
-    }
-    .content > :first-child { margin-top: 0; }
-    .content p { margin: 0 0 1.1rem; }
-    .content h3 { font-size: 1.12rem; font-weight: 600; margin: 2rem 0 0.6rem; line-height: 1.35; }
-
-    /* research themes */
-    .themes { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 1.4rem; }
-    .themes li { padding-left: 1.1rem; border-left: 2px solid var(--rule); }
-    .themes li:first-child { border-left-color: var(--accent); }
-    .themes b { display: block; font-weight: 600; }
-    .themes span { color: var(--muted); }
-
-    /* entries: publications, teaching, experience */
-    .entries { list-style: none; margin: 0; padding: 0; }
-    .entries > li { padding: 1.1rem 0; border-top: 1px solid var(--rule); }
-    .entries > li:first-child { border-top: 0; padding-top: 0; }
-    .entry-title { font-weight: 500; }
-    .meta { font-family: var(--sans); font-size: 0.87rem; color: var(--muted); margin-top: 0.25rem; }
-    .status {
-      display: inline-block; font-family: var(--sans); font-size: 0.76rem; font-weight: 500;
-      padding: 0.08rem 0.5rem; border-radius: 999px; margin-left: 0.35rem; vertical-align: 0.12em;
-      background: var(--tint); color: var(--muted);
-    }
-    .status.live { background: var(--accent-soft); color: var(--accent); }
-    .entries .desc { margin: 0.45rem 0 0; color: var(--muted); font-size: 0.98rem; }
-
-    /* dated rows (experience) */
-    .dated > li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1rem; }
-    .dated .when { font-family: var(--sans); font-size: 0.87rem; color: var(--muted); padding-top: 0.2rem; }
-
-    /* contact routing */
-    .routes { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1.5rem 2rem; margin: 1.5rem 0 0; }
-    .routes h3 { font-family: var(--sans); font-size: 0.95rem; margin: 0 0 0.35rem; }
-    .routes p { margin: 0; color: var(--muted); font-size: 0.97rem; }
-    .profiles { font-family: var(--sans); font-size: 0.92rem; list-style: none; padding: 0; margin: 2rem 0 0; display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; }
-
-    /* ---------- Footer ---------- */
-    footer { padding: 2rem 0 3rem; font-family: var(--sans); font-size: 0.85rem; color: var(--muted); }
-
-    .meta b { font-weight: 600; color: var(--ink); white-space: nowrap; }
-    .content h3.sub { font-family: var(--sans); font-size: 0.85rem; font-weight: 600; color: var(--muted); margin: 2.25rem 0 0.9rem; }
-    .content > h3.sub:first-child { margin-top: 0; }
-    .dated .desc { margin-top: 0.35rem; }
-
-    /* ---------- Responsive ---------- */
-    @media (max-width: 52rem) {
-      .hero .wrap { grid-template-columns: 1fr; }
-      .topo { justify-self: start; max-width: 19rem; }
-      section.block .wrap { grid-template-columns: 1fr; gap: 1rem; }
-      section.block h2 { position: static; font-size: 1.05rem; }
-    }
-    @media (max-width: 34rem) {
-      body { font-size: 1rem; }
-      .brand { font-size: 0.98rem; }
-      .site-head .wrap { flex-direction: column; gap: 0.35rem; }
-      .nav { width: 100%; gap: 1rem; }
-      .dated > li { grid-template-columns: 1fr; gap: 0.15rem; }
-      .topo { max-width: 15rem; }
-      .nav { -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); mask-image: linear-gradient(90deg, #000 85%, transparent); }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="site-head">
     <div class="wrap">
-      <a class="brand" href="#top">Junaid Shuja</a>
-      <nav class="nav" aria-label="Sections">
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#teaching">Teaching</a>
-        <a href="#grants">Grants</a>
-        <a href="#experience">Experience</a>
-        <a href="#talks">Talks</a>
-        <a href="#contact">Contact</a>
+      <a class="brand" href="index.html">Junaid Shuja</a>
+      <nav class="nav" aria-label="Site">
+        <a href="research.html">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="ai-education.html">AI in SE Education</a>
+        <a href="talks.html">Talks</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </div>
   </header>
@@ -205,16 +40,16 @@
           <p class="hero-who"><strong>Dr. Junaid Shuja</strong>, Assistant Professor of Computer Science<br>Southeast Missouri State University</p>
           <!-- Positioning statement: edit freely, keep it to one sentence -->
           <h1>I build machine learning for networked systems, and I study how AI can make students better software engineers rather than more dependent ones.</h1>
-          <p class="lede">My research spans edge and cloud computing, deep reinforcement learning for computation offloading, IoT and blockchain security, and AI-assisted software engineering education. I have taught for more than 11 years, across 21+ courses, and hold a Ph.D. with distinction from the University of Malaya.</p>
-          <ul class="hero-links">
-            <li><a href="cv.pdf">Curriculum vitae (PDF)</a></li>
-            <li><a href="#publications">Publications</a></li>
-            <li><a href="#contact">Get in touch</a></li>
+          <p class="lede">My research spans edge and cloud computing, deep reinforcement learning for computation offloading, IoT and blockchain security, and AI in software engineering education. I have taught for more than 11 years, across 21+ courses, and hold a Ph.D. with distinction from the University of Malaya.</p>
+          <ul class="actions">
+            <li><a class="btn primary" href="talks.html#invite">Invite me to speak</a></li>
+            <li><a class="btn" href="ai-education.html">AI in SE education</a></li>
+            <li><a class="btn" href="research.html">My research</a></li>
           </ul>
         </div>
 
         <figure class="topo" aria-hidden="true">
-          <svg viewBox="0 0 300 220" role="img">
+          <svg viewBox="0 0 300 220">
             <path class="link" d="M40 170 L120 110 L210 60 M120 110 L230 160 M210 60 L230 160"/>
             <path id="route" class="path" d="M40 170 L120 110 L210 60 L230 160"/>
             <circle class="node" cx="40" cy="170" r="7"/>
@@ -236,250 +71,68 @@
       </div>
     </div>
 
-    <!-- ================= RESEARCH ================= -->
-    <section class="block" id="research" aria-labelledby="h-research">
+    <!-- ================= CREDIBILITY STRIP ================= -->
+    <div class="creds" aria-label="Highlights">
+      <div class="wrap">
+        <ul>
+          <li><b>NAIRR Pilot speaker</b>Classroom Expansion Conference, Orlando, 2026</li>
+          <li><b>McDougall Endowed Fellow</b>“Empowering Faculty through AI,” SEMO</li>
+          <li><b>General Chair</b>Intl. Conference on Advanced Engineering, Technology and Applications, 2026</li>
+          <li><b>Best paper award</b>SPECTS 2018, France</li>
+          <li><b>Certified educator</b>Cisco CCNA Instructor · AWS Academy Educator</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ================= FEATURED: AI IN SE EDUCATION ================= -->
+    <section class="feature" aria-labelledby="h-feature">
+      <div class="wrap">
+        <div class="feature-card">
+          <div>
+            <p class="eyebrow">Featured</p>
+            <h2 id="h-feature">AI in Software Engineering Education</h2>
+            <p>Students should learn to engineer software first and to work with AI second. In CS445 I sequence manual and AI-assisted work with my Human-Grounded AI-Assisted framework, and I am adopting the AI Assessment Scale so every assignment states exactly what AI use is expected.</p>
+            <ul class="actions">
+              <li><a class="btn primary" href="ai-education.html">Read about the approach</a></li>
+            </ul>
+          </div>
+          <p class="stat">
+            <span class="num">54% → 78%</span>
+            <span class="cap">Mean CS445 assignment scores across two semesters, before and after structured, human-first AI integration.</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RESEARCH SNAPSHOT ================= -->
+    <section class="block" aria-labelledby="h-research">
       <div class="wrap">
         <h2 id="h-research">Research</h2>
         <div class="content">
           <p>My foundational work sits where machine learning meets computer networks, going back to my doctoral work on offloading for mobile cloud computing. More recently I have turned the same empirical lens on how generative AI changes the way software engineering is taught and how research itself is reviewed.</p>
           <ul class="themes">
-            <li><b>AI-assisted software engineering education</b><span>A Human-Grounded AI-Assisted framework that sequences manual and AI-assisted learning, piloted and measured across multiple semesters of CS445.</span></li>
-            <li><b>Edge computing and computation offloading</b><span>Deep reinforcement learning (Dueling DQN, PPO) and neural approaches for offloading decisions in mobile edge and vehicular networks.</span></li>
-            <li><b>Federated learning and intelligent IoT</b><span>Federated learning for digital-twin vehicular networks, and UAV- and IoT-assisted monitoring architectures.</span></li>
-            <li><b>Security and blockchain</b><span>Lightweight encryption for IoT, tamper detection in sensor networks, and blockchain frameworks for traceability and trusted records.</span></li>
-            <li><b>AI and research integrity</b><span>Telling authentic, generic, and AI-generated peer reviews apart, and asking whether AI-written reviews deserve trust.</span></li>
+            <li><b>AI-assisted software engineering education</b><span>Sequencing manual and AI-assisted learning, measured across semesters of CS445.</span></li>
+            <li><b>Edge computing and computation offloading</b><span>Deep reinforcement learning for offloading decisions in mobile edge and vehicular networks.</span></li>
+            <li><b>AI and research integrity</b><span>Telling authentic, generic, and AI-generated peer reviews apart.</span></li>
           </ul>
-          <p style="margin-top:1.5rem"><a href="#contact">Interested in working together?</a> I welcome inquiries from students and collaborators in any of these areas.</p>
+          <p class="more"><a href="research.html">All research themes, grants, and honors →</a></p>
         </div>
       </div>
     </section>
 
-    <!-- ================= PUBLICATIONS ================= -->
-    <section class="block" id="publications" aria-labelledby="h-pubs">
+    <!-- ================= RECENT TALKS ================= -->
+    <section class="block" aria-labelledby="h-talks">
       <div class="wrap">
-        <h2 id="h-pubs">Selected publications</h2>
-        <div class="content">
-          <ul class="entries pubs">
-            <li>
-              <span class="entry-title">Beyond Detection: Do AI-Generated Peer Reviews Deserve Our Trust? A Manuscript-Matched Comparison Across Two Venues</span>
-              <span class="status">Under review</span>
-              <div class="meta"><b>J. Shuja</b> with J. Ara. Special issue on Human Factors in Generative AI: Trust, Usability, and Responsible Adoption.</div>
-            </li>
-            <li>
-              <span class="entry-title">Applications of Machine Learning for EEG-Based Neurological Disorders: A Review, Taxonomy, and Comparative Analysis</span>
-              <span class="status">Under review</span>
-              <div class="meta"><b>J. Shuja</b> with A. Saha and co-authors. Cluster Computing.</div>
-            </li>
-            <li>
-              <span class="entry-title">Human-Grounded AI-Assisted Software Engineering Education: An Empirical Study of Learning Outcomes</span>
-              <div class="meta"><b>J. Shuja</b>, A. Saha. International Conference on Software Engineering of Emerging Technologies (SEET), Behrend, PA, 2026.</div>
-              <p class="desc">A two-semester classroom study in which mean assignment scores rose from roughly 54% to 78% after structured, human-first AI integration.</p>
-            </li>
-            <li>
-              <span class="entry-title">Classifying Scientific Peer Reviews: Distinguishing Authentic, Generic, and AI-Generated Feedback</span>
-              <div class="meta">A. Aftab, J. Ara, A. Humayun, K. Malik, <b>J. Shuja</b>. IEEE International Conference on Future Machine Learning and Data Science (FMLDS), Los Angeles, 2025.</div>
-            </li>
-            <li>
-              <span class="entry-title">Deep Reinforcement Learning with Dueling DQN for Partial Computation Offloading in Mobile Edge Computing</span>
-              <div class="meta">E. Mustafa, <b>J. Shuja</b>, F. Rehman, et al. IEEE Access, vol. 13, 2025.</div>
-            </li>
-            <li>
-              <span class="entry-title">Computation Offloading in Vehicular Communications using PPO-Based Deep Reinforcement Learning</span>
-              <div class="meta">E. Mustafa, <b>J. Shuja</b>, F. Rehman, et al. The Journal of Supercomputing, vol. 81, 2025.</div>
-            </li>
-            <li>
-              <span class="entry-title">Lightweight Image Encryption Scheme for IoT Environment and Machine Learning-Driven Robust S-Box Selection</span>
-              <div class="meta">A. Shafique, A. Mehmood, M. Alawida, A. N. Khan, <b>J. Shuja</b>. Telecommunication Systems, vol. 88, 2025.</div>
-            </li>
-            <li>
-              <span class="entry-title">Neural Networks Meet Computation Offloading in Mobile Edge Networks: Applications, Taxonomy, and Open Issues</span>
-              <div class="meta">E. Mustafa, <b>J. Shuja</b>, F. Rehman, et al. Journal of Network and Computer Applications, vol. 226, 2024.</div>
-            </li>
-            <li>
-              <span class="entry-title">Federated Learning for Digital Twin-Based Vehicular Networks: Architecture and Challenges</span>
-              <div class="meta">L. U. Khan, E. Mustafa, <b>J. Shuja</b>, et al. IEEE Wireless Communications, vol. 31, no. 2, 2024.</div>
-            </li>
-            <li>
-              <span class="entry-title">Performance Assessment of Dynamic Analysis Based Energy Estimation Tools</span>
-              <span class="status live">Best paper award</span>
-              <div class="meta">R. W. Ahmad, S. H. Ab Hamid, A. Gani, M. S. Obaidat, <b>J. Shuja</b>, et al. International Symposium on Performance Evaluation of Computer and Telecommunication Systems (SPECTS), France, 2018.</div>
-            </li>
-          </ul>
-          <p style="margin-top:1.25rem">Full list on <a href="https://scholar.google.com/citations?user=tWRIBtoAAAAJ&amp;hl=en">Google Scholar</a>.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= TEACHING ================= -->
-    <section class="block" id="teaching" aria-labelledby="h-teaching">
-      <div class="wrap">
-        <h2 id="h-teaching">Teaching</h2>
-        <div class="content">
-          <p>I teach systems, networks, security, cloud, and software engineering, and I am a Cisco-certified CCNA Instructor and AWS Academy Educator. My courses are project-based: students learn by building, and AI tools are introduced deliberately, after the fundamentals, not instead of them.</p>
-          <ul class="entries">
-            <li>
-              <span class="entry-title">CS445 Software Engineering</span>
-              <p class="desc">A semester-long team project course covering requirements, UML design, testing, and delivery. Home of the Human-Grounded AI-Assisted framework.</p>
-            </li>
-            <li>
-              <span class="entry-title">Operating Systems</span> <span class="status">Online</span>
-              <p class="desc">Processes, scheduling, memory management, concurrency, and file systems.</p>
-            </li>
-            <li>
-              <span class="entry-title">CY440 Cloud Computing (AWS Cloud Foundations)</span>
-              <p class="desc">Core cloud concepts and services, taught with AWS Academy curriculum and hands-on labs.</p>
-            </li>
-            <li>
-              <span class="entry-title">Web Development and Security</span>
-              <p class="desc">Building web applications and defending them against common attacks.</p>
-            </li>
-            <li>
-              <span class="entry-title">Intrusion Detection Systems</span>
-              <p class="desc">Signature- and anomaly-based detection, network monitoring, and ML-driven IDS, within the cybersecurity curriculum.</p>
-            </li>
-            <li>
-              <span class="entry-title">Computer Networks</span>
-              <p class="desc">Redesigned around active learning and gamification at Universiti Teknologi PETRONAS, published in the 2024 TLIF proceedings.</p>
-            </li>
-            <li>
-              <span class="entry-title">Generative AI</span> <span class="status live">New course in development</span>
-              <p class="desc">A twelve-module course on foundation models, transformers, and building with generative AI responsibly.</p>
-            </li>
-          </ul>
-          <p style="margin-top:1.25rem">I also run professional training, including a short course on data visualization and analysis for machine learning in Python for UTP's Centre for Advanced and Professional Education.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= GRANTS & HONORS ================= -->
-    <section class="block" id="grants" aria-labelledby="h-grants">
-      <div class="wrap">
-        <h2 id="h-grants">Grants and honors</h2>
-        <div class="content">
-          <h3 class="sub">Current</h3>
-          <ul class="entries">
-            <li>
-              <span class="entry-title">Applying machine learning to classify valid reviews in the peer-review process</span>
-              <div class="meta">PI. SEMO Grants and Research Funding Committee, 2025–26</div>
-            </li>
-            <li>
-              <span class="entry-title">AI-Integrated Software Engineering Curriculum and Assessment</span>
-              <div class="meta">PI. Southeast Missouri State University, 2026</div>
-            </li>
-            <li>
-              <span class="entry-title">Gerald S. McDougall Endowed Fellowship</span>
-              <div class="meta">Southeast Missouri State University</div>
-              <p class="desc">“Empowering Faculty through AI,” a train-the-trainer initiative delivering six AI-literacy workshops to Harrison College of Business and Computing faculty in Fall 2026.</p>
-            </li>
-          </ul>
-
-          <h3 class="sub">Submitted</h3>
-          <ul class="entries">
-            <li>
-              <span class="entry-title">CAREER: Human-Grounded AI-Assisted Software Engineering Education: An Empirical Framework for Sequencing Manual and AI-Assisted Learning</span>
-              <div class="meta">PI. National Science Foundation</div>
-            </li>
-            <li>
-              <span class="entry-title">CyberAI SFS: Building a CyberAI Workforce Pipeline through Integrated Scholarship, Research, and Government Service at SEMO</span>
-              <div class="meta">Co-PI. National Science Foundation</div>
-            </li>
-            <li>
-              <span class="entry-title">Collaborative Research: CyberTraining: Pilot: Advanced Generative-AI Training in Healthcare Domains</span>
-              <div class="meta">PI. National Science Foundation</div>
-            </li>
-            <li>
-              <span class="entry-title">GuardReview: A Locally Deployable Multi-Agent System for AI-Generated Text Detection in Scientific Peer Review</span>
-              <div class="meta">PI. Amazon Research</div>
-            </li>
-          </ul>
-
-          <h3 class="sub">Completed</h3>
-          <ul class="entries">
-            <li>
-              <span class="entry-title">Prototype for blockchain-enabled land record management</span>
-              <div class="meta">PI. Universiti Teknologi PETRONAS, 2023–24</div>
-            </li>
-            <li>
-              <span class="entry-title">Immutable port logistics using blockchain technology</span>
-              <div class="meta">Co-PI. Deanship of Scientific Research, University of Jeddah, 2023–24</div>
-            </li>
-            <li>
-              <span class="entry-title">Deep learning to predict COVID-19 infection from blood markers and chest CT images</span>
-              <div class="meta">Consultant. Ministry of Health, Saudi Arabia, 2020</div>
-            </li>
-            <li>
-              <span class="entry-title">Smart application for COVID-19 tracing</span>
-              <div class="meta">Consultant. Ministry of Health, Saudi Arabia, 2020</div>
-            </li>
-            <li>
-              <span class="entry-title">Establishment of a Mobile Cloud Computing Lab</span>
-              <div class="meta">PI. Higher Education Commission (HEC), Pakistan, 2017–19</div>
-            </li>
-          </ul>
-
-          <h3 class="sub">Honors</h3>
-          <ul class="entries">
-            <li><span class="entry-title">Best paper award</span><div class="meta">SPECTS 2018, France</div></li>
-            <li><span class="entry-title">Ph.D. with distinction and Graduate on Time award</span><div class="meta">University of Malaya, BrightSpark scholar</div></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= EXPERIENCE ================= -->
-    <section class="block" id="experience" aria-labelledby="h-exp">
-      <div class="wrap">
-        <h2 id="h-exp">Experience</h2>
+        <h2 id="h-talks">Recent talks</h2>
         <div class="content">
           <ul class="entries dated">
             <li>
-              <div class="when">2025 – present</div>
+              <div class="when">Fall 2026</div>
               <div>
-                <span class="entry-title">Assistant Professor of Computer Science (tenure-track)</span>
-                <div class="meta">Southeast Missouri State University, Cape Girardeau, Missouri</div>
+                <span class="entry-title">Is AI Killing Learning Outcomes?</span>
+                <div class="meta">Speaker. Kent Library Speaker Forum, Southeast Missouri State University</div>
               </div>
             </li>
-            <li>
-              <div class="when">2024 – 2025</div>
-              <div>
-                <span class="entry-title">Visiting Associate Professor</span>
-                <div class="meta">Southeast Missouri State University, Cape Girardeau, Missouri</div>
-              </div>
-            </li>
-            <li>
-              <div class="when">2023 – 2024</div>
-              <div>
-                <span class="entry-title">Senior Lecturer / Assistant Professor</span>
-                <div class="meta">Universiti Teknologi PETRONAS, Malaysia</div>
-                <p class="desc">Taught networks, cloud computing, and web development; supervised research, final-year projects, and technopreneurship.</p>
-              </div>
-            </li>
-            <li>
-              <div class="when">2017 – 2023</div>
-              <div>
-                <span class="entry-title">Assistant Professor of Computer Science</span>
-                <div class="meta">COMSATS University, Pakistan</div>
-              </div>
-            </li>
-            <li>
-              <div class="when">2013 – 2017</div>
-              <div>
-                <span class="entry-title">Ph.D., Computer Science (Distributed Systems / Mobile Cloud)</span>
-                <div class="meta">University of Malaya, Malaysia</div>
-                <p class="desc">Thesis: Integrated Vector Instruction Translator and Offloading Framework for Mobile Cloud Computing.</p>
-              </div>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- ================= TALKS & SERVICE ================= -->
-    <section class="block" id="talks" aria-labelledby="h-talks">
-      <div class="wrap">
-        <h2 id="h-talks">Talks and service</h2>
-        <div class="content">
-          <ul class="entries dated">
             <li>
               <div class="when">June 2026</div>
               <div>
@@ -491,67 +144,59 @@
               <div class="when">May 2026</div>
               <div>
                 <span class="entry-title">The Role of AI in Peer Review</span>
-                <div class="meta">Invited speaker. Intl. Conference on Intelligent Systems, Blockchain, and Communication Technologies, Central Michigan University</div>
-              </div>
-            </li>
-            <li>
-              <div class="when">Sept 2023</div>
-              <div>
-                <span class="entry-title">Keynote</span>
-                <div class="meta">International Conference on Emerging Trends and Applications in Artificial Intelligence (ICETAI), Istanbul</div>
-              </div>
-            </li>
-            <li>
-              <div class="when">Sept 2023</div>
-              <div>
-                <span class="entry-title">Invited talk</span>
-                <div class="meta">Information Systems Postgraduate Research Talk Series, Institut Teknologi Sepuluh Nopember, Indonesia</div>
+                <div class="meta">Invited speaker. Central Michigan University</div>
               </div>
             </li>
           </ul>
+          <p class="more"><a href="talks.html">All talks, topics, and service →</a></p>
+        </div>
+      </div>
+    </section>
 
-          <h3 class="sub">Service</h3>
+    <!-- ================= RECENT PUBLICATIONS ================= -->
+    <section class="block" aria-labelledby="h-pubs">
+      <div class="wrap">
+        <h2 id="h-pubs">Recent publications</h2>
+        <div class="content">
           <ul class="entries">
-            <li><span class="entry-title">General Chair</span><div class="meta">5th International Conference on Advanced Engineering, Technology and Applications, Cape Girardeau, 2026</div></li>
-            <li><span class="entry-title">PhD Forum and Posters Chair</span><div class="meta">10th International Conference on Fog and Mobile Edge Computing (FMEC), Tampa, 2025</div></li>
-            <li><span class="entry-title">Organizing committee and session chair</span><div class="meta">ACM Southeast Conference (ACMSE), Southeast Missouri State University, 2025</div></li>
-            <li><span class="entry-title">Technical Program Chair, then Publication and Publicity Chair</span><div class="meta">IEEE International Conference on AI, Blockchain, and IoT (AIBThings), Central Michigan University, 2023–2025</div></li>
-            <li><span class="entry-title">Founding faculty lead, AWS Cloud Club at SEMO</span><div class="meta">Connecting students with AWS training in cloud, AI/ML, generative AI, and security</div></li>
+            <li>
+              <span class="entry-title">Human-Grounded AI-Assisted Software Engineering Education: An Empirical Study of Learning Outcomes</span>
+              <div class="meta"><b>J. Shuja</b>, A. Saha. SEET 2026, Behrend, PA.</div>
+            </li>
+            <li>
+              <span class="entry-title">Classifying Scientific Peer Reviews: Distinguishing Authentic, Generic, and AI-Generated Feedback</span>
+              <div class="meta">A. Aftab, J. Ara, A. Humayun, K. Malik, <b>J. Shuja</b>. IEEE FMLDS 2025, Los Angeles.</div>
+            </li>
+            <li>
+              <span class="entry-title">Deep Reinforcement Learning with Dueling DQN for Partial Computation Offloading in Mobile Edge Computing</span>
+              <div class="meta">E. Mustafa, <b>J. Shuja</b>, F. Rehman, et al. IEEE Access, vol. 13, 2025.</div>
+            </li>
           </ul>
+          <p class="more"><a href="publications.html">Selected publications →</a></p>
         </div>
       </div>
     </section>
 
     <!-- ================= CONTACT ================= -->
-    <section class="block" id="contact" aria-labelledby="h-contact">
+    <section class="block" aria-labelledby="h-contact">
       <div class="wrap">
-        <h2 id="h-contact">Contact</h2>
+        <h2 id="h-contact">Get in touch</h2>
         <div class="content">
-          <p>The fastest way to reach me is email: <a href="mailto:jshuja@semo.edu">jshuja@semo.edu</a></p>
-          <div class="routes">
-            <div>
-              <h3>Students</h3>
-              <p>For course questions, use Canvas messages. For research or independent study, email me with your interests and a CV.</p>
-            </div>
-            <div>
-              <h3>Collaborators</h3>
-              <p>Open to joint work on edge intelligence, network and IoT security, and AI in computing education.</p>
-            </div>
-            <div>
-              <h3>Workshops and talks</h3>
-              <p>I run AI-literacy workshops for faculty and professional training in machine learning with Python.</p>
-            </div>
-          </div>
-          <ul class="profiles">
-            <li><a href="https://scholar.google.com/citations?user=tWRIBtoAAAAJ&amp;hl=en">Google Scholar</a></li>
-          </ul>
+          <p>Students, collaborators, and event organizers can reach me at <a href="mailto:jshuja@semo.edu">jshuja@semo.edu</a>. <a href="contact.html">More on how to get in touch →</a></p>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="wrap">© <span id="yr">2026</span> Junaid Shuja. Department of Computer Science, Southeast Missouri State University</div>
+    <div class="wrap">
+      <div>© <span id="yr">2026</span> Junaid Shuja · Department of Computer Science, Southeast Missouri State University</div>
+      <ul>
+        <li><a href="mailto:jshuja@semo.edu">jshuja@semo.edu</a></li>
+        <li><a href="https://scholar.google.com/citations?user=tWRIBtoAAAAJ&amp;hl=en">Google Scholar</a></li>
+        <!-- Add when ready: LinkedIn, ORCID, GitHub, DBLP -->
+      </ul>
+    </div>
   </footer>
 
   <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
